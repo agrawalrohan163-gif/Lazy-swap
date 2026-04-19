@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "types": ["node", "jest"],
+    "rootDir": ".",
+    "ignoreDeprecations": "6.0"
+  },
+  "include": ["lib/**/*.ts"]
+}

@@ -1,0 +1,13 @@
+{
+  "pages": {
+    "/_app": []
+  },
+  "devFiles": [],
+  "polyfillFiles": [],
+  "lowPriorityFiles": [
+    "static/BITpOx90V4-qHx95ANmzY/_buildManifest.js",
+    "static/BITpOx90V4-qHx95ANmzY/_ssgManifest.js",
+    "static/BITpOx90V4-qHx95ANmzY/_clientMiddlewareManifest.js"
+  ],
+  "rootMainFiles": []
+}

@@ -1,0 +1,11 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/swap/history/route": "app/api/swap/history/route.js",
+  "/api/swap/initiate/route": "app/api/swap/initiate/route.js",
+  "/api/swap/status/[swapId]/route": "app/api/swap/status/[swapId]/route.js",
+  "/api/webhook/alchemy/route": "app/api/webhook/alchemy/route.js",
+  "/history/page": "app/history/page.js",
+  "/page": "app/page.js",
+  "/status/[swapId]/page": "app/status/[swapId]/page.js"
+}

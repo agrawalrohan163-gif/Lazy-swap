@@ -1,0 +1,3 @@
+{
+  "/api/swap/status/[swapId]/route": "app/api/swap/status/[swapId]/route.js"
+}

@@ -1,0 +1,3 @@
+{
+  "/status/[swapId]/page": "app/status/[swapId]/page.js"
+}

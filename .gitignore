@@ -1,0 +1,12 @@
+node_modules
+artifacts
+cache
+coverage
+typechain-types
+ignition/deployments
+.env
+.env.*
+!.env.example
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
